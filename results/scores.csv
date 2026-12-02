@@ -1,0 +1,7 @@
+contrast,low_hz,high_hz,accuracy,std,balanced_accuracy,balanced_std,chance,balanced_chance,n_epochs,counts
+left vs right imagery,8.0,12.0,0.677778,0.177237,0.680000,0.189956,0.500000,0.500000,42,"left=21, right=21"
+left vs right imagery,13.0,30.0,0.655556,0.184814,0.657500,0.184485,0.500000,0.500000,42,"left=21, right=21"
+left vs right imagery,8.0,30.0,0.633333,0.166048,0.635000,0.167166,0.500000,0.500000,42,"left=21, right=21"
+rest vs left imagery,8.0,12.0,0.684615,0.105409,0.619444,0.114568,0.666667,0.500000,63,"rest=42, left=21"
+rest vs left vs right imagery,8.0,12.0,0.564706,0.104493,0.494444,0.101167,0.500000,0.333333,84,"rest=42, left=21, right=21"
+left imagery vs left execution,8.0,12.0,0.411111,0.128834,0.420000,0.130064,0.500000,0.500000,42,"imagery=21, execution=21"
